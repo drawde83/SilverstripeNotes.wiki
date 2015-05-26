@@ -6,7 +6,7 @@ Welcome to the SilverstripeLibrary wiki!
 * [cheatsheets](cheatsheets)
     * [a-config-php-cheatsheet](http://www.ssbits.com/snippets/2010/a-config-php-cheatsheet/)
 * [Recipes](Recipes)
-    * coming soon.
+    * [customise_site_reports](http://doc.silverstripe.org/en/developer_guides/customising_the_admin_interface/how_tos/customise_site_reports/)
 * [Tips](Tips)
     * coming soon.
 * [Troubleshooting](Troubleshooting)
