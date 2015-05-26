@@ -1,15 +1,19 @@
 Welcome to the SilverstripeLibrary wiki!
 
-* Useful Links
+* [Useful Links](Useful Links)
     * [left and main](http://www.leftandmain.com/)
     * [ssbits](http://www.ssbits.com)
-* cheatsheets
+* [cheatsheets](cheatsheets)
     * [a-config-php-cheatsheet](http://www.ssbits.com/snippets/2010/a-config-php-cheatsheet/)
-* Recipes
+* [Recipes](Recipes)
     * coming soon.
-* Tips
+* [Tips](Tips)
     * coming soon.
-* Troubleshooting
+* [Troubleshooting](Troubleshooting)
     * [8-common-silverstripe-errors-explained-and-solved](http://www.leftandmain.com/silverstripe-tips/2010/09/08/8-common-silverstripe-errors-explained-and-solved/)
-* Code Snippets
+* [Code Snippets](Code Snippets)
     * coming soon.
+
+# Special Topics
+* [Installation](Installation)
+* [Angularjs](Angularjs)
