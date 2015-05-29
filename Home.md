@@ -10,7 +10,7 @@ Welcome to the SilverstripeLibrary wiki!
 * [Recipes](Recipes)
     * [customise_site_reports]
 (http://doc.silverstripe.org/en/developer_guides/customising_the_admin_interface/how_tos/customise_site_reports/)
-    * [howto/string-template](howto/template-from-string)
+    * [howto/template-from-string](howto/template-from-string)
 * [Tips](Tips)
     * coming soon.
 * [Troubleshooting](Troubleshooting)
