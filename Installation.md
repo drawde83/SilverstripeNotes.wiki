@@ -12,3 +12,20 @@ I've found the best box to use is Scotch-Box.
 
 
 ###PhpMyAdmin
+    sudo apt-get install phpmyadmin
+
+once installed going to http://192.168.33.10/phpmyadmin gives a file not found error
+
+Open apache.conf using your favorite editor, mine is vim :)
+
+    sudo vim /etc/apache2/apache2.conf
+
+Then add the following line:
+
+    Include /etc/phpmyadmin/apache.conf
+
+then restart the server
+    sudo service apache2 restart
+
+
+[http://askubuntu.com/a/387074](http://askubuntu.com/a/387074)
