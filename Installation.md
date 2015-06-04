@@ -8,8 +8,13 @@ I've found the best box to use is Scotch-Box.
 
     git clone https://github.com/scotch-io/scotch-box.git my-project
 
+### Silverstripe requirements
+**the following notes havn't been tested.**
+
+    sudo apt-get install php5-gd php5-curl php5-tidy
 
 
+in your php.ini file add the date.timezone setting as Pacific/Auckland
 
 ###PhpMyAdmin
     sudo apt-get install phpmyadmin
