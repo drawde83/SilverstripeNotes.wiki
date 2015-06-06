@@ -13,8 +13,12 @@ I've found the best box to use is Scotch-Box.
 
     sudo apt-get install php5-gd php5-curl php5-tidy
 
-
+#### php.ini
+/etc/php5/apache2/php.ini
 in your php.ini file add the date.timezone setting as Pacific/Auckland
+
+running out of memory during installation.
+memory_limit = 512M
 
 ###PhpMyAdmin
     sudo apt-get install phpmyadmin
